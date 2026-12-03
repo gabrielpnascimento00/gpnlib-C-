@@ -1,0 +1,8 @@
+# binários de teste
+*.out
+*.exe
+*.o
+a.out
+build/
+output/
+.vscode/

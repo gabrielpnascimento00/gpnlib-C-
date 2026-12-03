@@ -115,6 +115,12 @@ Biblioteca (notebook) de programação competitiva em C++, montada a partir das 
 | ConvexHull.cpp | Envoltória convexa (Andrew); lados iluminados por uma fonte de luz | O(n log n) |
 | PontoEmPoligono.cpp | Ponto em polígono qualquer (raio e winding number) | O(n) |
 
+## PDF para impressão
+
+`notebook/gpnlib.pdf` é o notebook pronto para imprimir (A4, duas colunas, índice com páginas, 25 páginas).
+Para gerar de novo depois de mudar algum arquivo: `python3 notebook/gerar_pdf.py` (precisa de Chrome/Chromium,
+`pip install pygments pdfplumber`).
+
 ## Testes
 
 Todos os arquivos compilam com `g++ -std=c++17 -O2 -Wall -Wextra` sem avisos, e os `main` foram conferidos com os exemplos dos enunciados (CSES / AtCoder / PDFs).

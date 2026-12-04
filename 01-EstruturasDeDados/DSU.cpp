@@ -8,15 +8,14 @@
  * Complexidade: praticamente O(1) por operação (O(alfa(n)), inversa de Ackermann).
  * Cuidados: índices de 0 a n (funciona 0 ou 1-indexado). join devolve false se já estavam juntos
  *   (útil para achar arestas inúteis/ciclos). Para guardar o maior componente, atualize um max
- *   dentro do join (ver Homework_4/L.cpp).
- * Onde apareceu (variações):
- *   - Homework_4/L.cpp: tamanho do maior componente (max dentro do join).
- *   - Homework_4/F.cpp: aresta com join == false é inútil (fecha ciclo); depois liga os
+ *   dentro do join.
+ * Variações e usos:
+ *   - tamanho do maior componente (max dentro do join).
+ *   - aresta com join == false é inútil (fecha ciclo); depois liga os
  *     representantes (i com find(i) == i) em sequência, reaproveitando as arestas inúteis.
- *   - Homework_4/B.cpp (Mocha and Diana): duas DSUs; para cada par (i, j), adiciona a aresta
+ *   - Mocha and Diana: duas DSUs; para cada par (i, j), adiciona a aresta
  *     se i e j estão separados nas DUAS florestas. O(n² · alfa).
- *   - Homework_4/J.cpp e D.cpp: dentro do Kruskal (04-Grafos/Kruskal.cpp).
- * Origem: Homework_4/Estudos/DSU.cpp (código original, só comentado).
+ *   - usada dentro do Kruskal (04-Grafos/Kruskal.cpp).
  */
 #include <bits/stdc++.h>
 using namespace std;
@@ -49,12 +48,12 @@ struct DSU{
         }
         pai[b] = a;
         tamanho[a] += tamanho[b];
-        return true; 
+        return true;
     }
 };
 
 int main(){
-    
+
     ios_base::sync_with_stdio(false);
     cin.tie(0);
 

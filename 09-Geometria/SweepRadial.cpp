@@ -12,7 +12,6 @@
  * Complexidade: O(n log n).
  * Cuidados: tire a origem (0,0) da lista (não tem ângulo). Pontos na mesma direção empatam (cross 0):
  *   desempate por distância (dot(p,p) < dot(q,q)) se precisar.
- * Origem: PDF Aula 10 (Geometria), seção 2.
  */
 #include <bits/stdc++.h>
 using namespace std;

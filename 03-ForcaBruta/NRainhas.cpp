@@ -8,7 +8,6 @@
  * Complexidade: O(N!) no pior caso, bem menos com a poda (8 rainhas é instantâneo).
  * Otimização: guardar col[c], diag1[l + c] e diag2[l - c + N - 1] em vetores bool deixa
  *   PossoColocar O(1) (em vez de O(l)).
- * Origem: Homework_2/F.cpp.
  */
 #include <bits/stdc++.h>
 using namespace std;

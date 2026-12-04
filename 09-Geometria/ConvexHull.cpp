@@ -14,7 +14,6 @@
  * Exemplo 2 do PDF (fonte de luz): polígono convexo HORÁRIO e luz P fora dele: o lado a->b é
  *   iluminado se cross(b - a, P - a) > 0 (P estritamente à esquerda = lado de fora); colinear não
  *   ilumina. Resposta = 100 * (soma dos lados iluminados) / perímetro (função percentualIluminado).
- * Origem: PDF Aula 10 (Geometria), seção 7.
  */
 #include <bits/stdc++.h>
 using namespace std;

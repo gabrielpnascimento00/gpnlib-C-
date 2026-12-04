@@ -9,7 +9,6 @@
  * Cuidados: o produto pode estourar: pare quando prod > n / p[i] (aí n / prod seria 0).
  *   Com números que não são primos, use o MMC no lugar do produto.
  *   Complemento: "não divisíveis por nenhum" = n - resposta.
- * Origem: Homework_7/1_Uteis.cpp (main original, só comentado).
  */
 #include <bits/stdc++.h>
 using namespace std;

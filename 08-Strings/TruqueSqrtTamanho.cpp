@@ -14,7 +14,6 @@
  * Alternativa com Trie (Trie.cpp): para cada i, desça na trie por s[i], s[i+1], ...; cada nó terminal
  *   na profundidade d soma dp[i] em dp[i + d]. O(n²) passos, mas ~100 MB de trie.
  * Cuidados: o par de hashes vira um número só: a * M2 + b (cabe em long long).
- * Origem: PDF Aula 9 (Strings), seção 5.
  */
 #include <bits/stdc++.h>
 using namespace std;

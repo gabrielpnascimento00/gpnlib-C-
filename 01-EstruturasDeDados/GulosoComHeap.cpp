@@ -7,7 +7,6 @@
  *   nunca piora o futuro, então o guloso é ótimo.
  * Complexidade: O(n log n).
  * Padrão geral: "pegue sempre e, se estourar uma restrição, devolva o pior que pegou" (heap).
- * Origem: Homework_1/D.cpp.
  */
 #include <bits/stdc++.h>
 using namespace std;

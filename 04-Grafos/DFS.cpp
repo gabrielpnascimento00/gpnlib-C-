@@ -7,20 +7,19 @@
  * Complexidade: O(n + m).
  * Cuidados: recursão profunda (n ~ 10^5 a 10^6 numa linha) pode estourar a pilha em alguns
  *   juízes; aí use pilha explícita (stack) ou BFS. Zere visitado entre casos de teste.
- * Onde apareceu (variações abaixo):
- *   - Homework_3/A.cpp (Building Roads): conta componentes; resposta = componentes - 1,
+ * Variações e usos:
+ *   - Building Roads: conta componentes; resposta = componentes - 1,
  *     ligando o representante de cada componente ao do próximo.
- *   - Contest_4/E.cpp: é árvore? <=> conexo e sem ciclo (equivale a conexo e m == n - 1).
- *   - Homework_3/D.cpp: DFS em grid (flood fill).
- *   - Homework_3/E.cpp: robô seguindo setas no grid = grafo funcional (cada casa tem 1 saída).
+ *   - é árvore? <=> conexo e sem ciclo (equivale a conexo e m == n - 1).
+ *   - DFS em grid (flood fill).
+ *   - robô seguindo setas no grid = grafo funcional (cada casa tem 1 saída).
  * Ver também: Bipartido.cpp (DFS colorindo), BFS.cpp, OrdenacaoTopologica.cpp.
- * Origem: Homework_3/Estudos/DFS.cpp (código original, só comentado).
  */
 #include <bits/stdc++.h>
 using namespace std;
 #define endl '\n'
 
-const int MAXN = 2e5 + 5; // CORRIGIDO: era 2e5, e o vértice 2*10^5 (1-indexado) ficava fora do vetor
+const int MAXN = 2e5 + 5;
 vector<int> adj[MAXN];
 bool visitado[MAXN];
 int alcancados = 0;
@@ -36,7 +35,7 @@ void prox(int a){
     }
 }
 
-// ---------- Variação 1: componentes conexas (Homework_3/A.cpp) ----------
+// ---------- Variação 1: componentes conexas ----------
 // Devolve um representante por componente. Arestas faltando = representantes - 1.
 vector<int> componentes(int n){
     vector<int> repr;
@@ -46,7 +45,7 @@ vector<int> componentes(int n){
     return repr; // ligue repr[i] com repr[i+1]
 }
 
-// ---------- Variação 2: ciclo em grafo NÃO direcionado (Contest_4/E.cpp) ----------
+// ---------- Variação 2: ciclo em grafo NÃO direcionado ----------
 // Achar um vizinho já visitado que não é o pai = ciclo. (Com arestas repetidas, conte multiplicidade.)
 bool temCiclo(int v, int pai){
     visitado[v] = true;
@@ -57,7 +56,7 @@ bool temCiclo(int v, int pai){
     return false;
 }
 
-// ---------- Variação 3: flood fill em grid (Homework_3/D.cpp) ----------
+// ---------- Variação 3: flood fill em grid ----------
 int L, C;
 vector<string> mapa;
 vector<vector<bool>> vis;
@@ -68,7 +67,7 @@ void dfsGrid(int x, int y){
     dfsGrid(x + 1, y); dfsGrid(x - 1, y); dfsGrid(x, y + 1); dfsGrid(x, y - 1);
 }
 
-// ---------- Variação 4: grafo funcional (cada vértice tem UMA saída) (Homework_3/E.cpp) ----------
+// ---------- Variação 4: grafo funcional (cada vértice tem UMA saída) ----------
 // nxt[v] = próximo vértice, ou -1 se sai do mapa. Guarda em que passo cada vértice foi visto:
 // ao rever um vértice v, os passos antes do loop = ordem[v] e o loop tem passo_atual - ordem[v].
 pair<int,int> caminhaFuncional(int ini, const vector<int>& nxt){
@@ -80,7 +79,7 @@ pair<int,int> caminhaFuncional(int ini, const vector<int>& nxt){
 }
 
 int main(){
-    
+
     ios_base::sync_with_stdio(false);
     cin.tie(0);
 

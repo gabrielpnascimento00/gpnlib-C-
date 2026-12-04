@@ -8,7 +8,6 @@
  *   Base: dp[k][0] = k e dp[0][l] = l (contra a string vazia).
  * Complexidade: O(|a| * |b|) tempo e memória (dá para guardar só 2 linhas).
  * Cuidados: dp em índices 1..n, string em 0..n-1 (por isso a[i-1]).
- * Origem: Homework_5/H.cpp.
  */
 #include <bits/stdc++.h>
 using namespace std;

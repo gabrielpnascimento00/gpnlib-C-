@@ -7,12 +7,11 @@
  *   MESMA cor do vértice atual, é impossível. Rode a partir de todo vértice ainda sem cor
  *   (o grafo pode ser desconexo).
  * Complexidade: O(n + m).
- * Onde apareceu:
- *   - Homework_3/C.cpp (Building Teams): este código.
- *   - Homework_3/K.cpp (estradas dentro/fora do círculo): monta um GRAFO DE CONFLITOS
+ * Variações e usos:
+ *   - Building Teams: este código.
+ *   - estradas dentro/fora do círculo: monta um GRAFO DE CONFLITOS
  *     (aresta entre estradas i e j que se cruzam: a < c < b < d) e 2-colore:
  *     cor 0 = dentro ('i'), cor 1 = fora ('o').
- * Origem: Homework_3/C.cpp.
  */
 #include <bits/stdc++.h>
 using namespace std;

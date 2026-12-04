@@ -9,7 +9,6 @@
  * Cuidados: valide a entrada antes (dígito repetido já na entrada = "No solution");
  *   limpe as tabelas entre casos de teste.
  * Caixa (índices de 1 a 9): caixa = (ceil(lin/3) - 1) * 3 + ceil(col/3)  ==  ((lin-1)/3)*3 + (col-1)/3 + 1
- * Origem: Homework_2/H.cpp.
  */
 #include <bits/stdc++.h>
 using namespace std;

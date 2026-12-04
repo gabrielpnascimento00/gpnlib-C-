@@ -8,9 +8,9 @@
  *   sempre A ou B, então resposta(v) = max(distA[v], distB[v]).
  * Complexidade: O(n) (três BFS).
  * Cuidados: só vale para ÁRVORE (n - 1 arestas, conexa). Com pesos, troque a BFS por DFS somando pesos.
- * Onde apareceu:
- *   - Homework_3/F.cpp (Tree Distances I): este main.
- *   - Homework_3/J.cpp (3 vértices, máximo de arestas cobertas): vértices do diâmetro são os i com
+ * Variações e usos:
+ *   - Tree Distances I: este main.
+ *   - 3 vértices, máximo de arestas cobertas: vértices do diâmetro são os i com
  *     distA[i] + distB[i] == diâmetro; BFS multi-origem a partir deles; o terceiro vértice é o
  *     mais longe do caminho (fora A e B); resposta = diâmetro + essa distância (função abaixo).
  */
@@ -36,7 +36,7 @@ vector<int> BFS(const vector<int>& origens, int n){ // várias origens possívei
 
 int maisLonge(const vector<int>& dist){ return max_element(all(dist)) - dist.begin(); }
 
-// Homework_3/J.cpp: devolve {arestas cobertas, {A, B, C}}
+// devolve {arestas cobertas, {A, B, C}}
 pair<int, vector<int>> tresVertices(int n){
     int A = maisLonge(BFS({1}, n));
     auto distA = BFS({A}, n);

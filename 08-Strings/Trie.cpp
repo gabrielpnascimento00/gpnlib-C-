@@ -12,7 +12,6 @@
  *   Alfabeto grande/desconhecido: map<char, int> por nó (O(log) por passo, só os filhos que existem).
  * Cuidados: em insere, guarde novoNo() numa variável ANTES de atribuir (o vector pode realocar).
  *   Remover: decremente passam no caminho (e trate terminal como contador se houver repetidas).
- * Origem: PDF Aula 9 (Strings), seção 2.
  */
 #include <bits/stdc++.h>
 using namespace std;

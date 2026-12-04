@@ -117,7 +117,7 @@ Biblioteca (notebook) de programação competitiva em C++, montada a partir das 
 
 ## PDF para impressão
 
-`notebook/gpnlib.pdf` é o notebook pronto para imprimir (A4, duas colunas, índice com páginas, 25 páginas).
+`notebook/gpnlib.pdf` é o notebook pronto para imprimir (A4, duas colunas, índice com páginas, 24 páginas).
 Para gerar de novo depois de mudar algum arquivo: `python3 notebook/gerar_pdf.py` (precisa de Chrome/Chromium,
 `pip install pygments pdfplumber`).
 

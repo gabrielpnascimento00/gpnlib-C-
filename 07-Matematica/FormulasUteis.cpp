@@ -1,14 +1,14 @@
 /*
  * FormulasUteis (contas que resolvem questões ad hoc em O(1) ou O(n log n))
- *   - Soma 1..n = n(n+1)/2 -> número que falta numa sequência 1..n = n(n+1)/2 - soma (Contest_1/A.py).
+ *   - Soma 1..n = n(n+1)/2 -> número que falta numa sequência 1..n = n(n+1)/2 - soma.
  *   - Soma de PA: (primeiro + último) * qtde / 2. Quantos termos k até a soma passar de S:
- *     k(k+1)/2 >= S, resolve com busca binária ou k ~ sqrt(2S) (Contest_2/L.cpp, Contest_3/C.cpp).
- *   - Teto da divisão sem double: (a + b - 1) / b, com a, b > 0 (Contest_3/I.cpp).
- *   - Mediana minimiza soma |x_i - m| (Stick Lengths, Contest_3/D.cpp): ordene e use a[n/2].
+ *     k(k+1)/2 >= S, resolve com busca binária ou k ~ sqrt(2S).
+ *   - Teto da divisão sem double: (a + b - 1) / b, com a, b > 0.
+ *   - Mediana minimiza soma |x_i - m| (Stick Lengths): ordene e use a[n/2].
  *     (A MÉDIA minimiza a soma dos QUADRADOS.)
- *   - Raiz digital (somar dígitos até sobrar 1 dígito): 1 + (n - 1) % 9 para n > 0 (Contest_1/K.py
- *     contava quantas somas eram feitas: aí simule, a cada passo o número cai para <= 9 * dígitos).
- *   - Arredondar para o múltiplo de 5 mais próximo quando está a 1 de distância (Contest_6/L.cpp):
+ *   - Raiz digital (somar dígitos até sobrar 1 dígito): 1 + (n - 1) % 9 para n > 0.
+ *     Se pede quantas somas são feitas, simule: a cada passo o número cai para <= 9 * dígitos.
+ *   - Arredondar para o múltiplo de 5 mais próximo quando está a 1 de distância:
  *     teste (x + 1) % 5 == 0 e (x - 1) % 5 == 0.
  *   - Contagem de pares: n(n-1)/2. Potência de 2 / bits: 06-Bitmask/OperacoesDeBits.cpp.
  * Cuidados: tudo em long long (n(n+1) estoura int com n ~ 10^5).

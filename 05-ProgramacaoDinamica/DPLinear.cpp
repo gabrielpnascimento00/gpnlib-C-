@@ -8,7 +8,6 @@
  *        (2) esc_a = a + max(ant_b, ant_c) (e igual para b e c); só o dia anterior importa,
  *            então bastam 3 variáveis (memória O(1)).
  * Complexidade: O(n) (Frog com k pulos: O(n * k)).
- * Origem: Homework_5/B.cpp (Frog 1) e Homework_5/C.cpp (Vacation), AtCoder DP Contest.
  */
 #include <bits/stdc++.h>
 using namespace std;

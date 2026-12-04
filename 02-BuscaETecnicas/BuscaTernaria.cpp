@@ -10,7 +10,6 @@
  * Cuidados: a função precisa ser ESTRITAMENTE unimodal (patamares enganam). Use número fixo de
  *   iterações em vez de while(hi - lo > eps). Para máximo, inverta a comparação.
  *   Minimize a distância AO QUADRADO (sem sqrt) e tire a raiz só no final.
- * Origem: PDF Aula 10 (Geometria), seção 5. Exemplo: menor distância entre dois drones.
  */
 #include <bits/stdc++.h>
 using namespace std;

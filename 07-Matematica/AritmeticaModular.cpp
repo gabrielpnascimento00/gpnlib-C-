@@ -9,15 +9,12 @@
  *   - Inverso (MOD primo, pequeno teorema de Fermat): b^(-1) = b^(MOD-2) mod MOD.
  *     a / b mod MOD = a * b^(MOD-2) mod MOD.
  *   - a^(b^c) mod p (p primo, a não múltiplo de p): o expoente pode ser reduzido mod (p - 1):
- *     calcule e = b^c mod (p-1) e depois a^e mod p (Homework_7/N.cpp).
+ *     calcule e = b^c mod (p-1) e depois a^e mod p.
  * Complexidade: O(1) por operação; fexp e inverso O(log).
  * Cuidados: produto de dois valores < 10^9+7 cabe em long long (~10^18), mas não em int.
  *   Subtração pode ficar negativa: some MOD. Nunca divida direto: multiplique pelo inverso.
  *   Se o módulo NÃO for primo, o inverso precisa do Euclides estendido (e só existe se gcd = 1).
  *   Para módulo até ~10^18 use __int128 no produto (ver MillerRabin.cpp).
- *   CORRIGIDO em relação ao 1_Uteis.cpp: faltava "using namespace std" e fexp recebia int
- *   (truncava a base long long).
- * Origem: Homework_7/1_Uteis.cpp (primeira parte), Homework_7/M.cpp e N.cpp.
  */
 #include <bits/stdc++.h>
 using namespace std;
@@ -44,7 +41,7 @@ ll fexp(ll a, ll exp, ll m = MOD){ // a^exp mod m
 ll inv(ll b) { return fexp(b, MOD - 2); }   // só se MOD for primo
 ll mod_div(ll a, ll b) { return mod_mul(a, inv(b)); }
 
-// Homework_7/N.cpp: a^(b^c) mod MOD (MOD primo). Expoente reduzido mod (MOD - 1) por Fermat.
+// a^(b^c) mod MOD (MOD primo). Expoente reduzido mod (MOD - 1) por Fermat.
 ll torre(ll a, ll b, ll c){ return fexp(a, fexp(b, c, MOD - 1), MOD); }
 
 int main(){

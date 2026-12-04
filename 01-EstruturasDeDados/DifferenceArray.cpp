@@ -9,7 +9,6 @@
  * Cuidados: o -1 no ponto b faz o intervalo ser [a, b) (quem sai em b não conta com quem entra em b).
  *   Se intervalos que se encostam contam como sobrepostos, marque o -1 em b + 1.
  * Ver também: 09-Geometria/SweepLine.cpp (mesma ideia com eventos ordenados).
- * Origem: Homework_2/D.cpp (Restaurant Customers).
  */
 #include <bits/stdc++.h>
 using namespace std;

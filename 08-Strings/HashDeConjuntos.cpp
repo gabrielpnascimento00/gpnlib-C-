@@ -10,7 +10,6 @@
  * Complexidade: O(n log n) por causa do map; O(1) por consulta.
  * Variação: multiconjunto (repetição importa) -> some (mod 2^64) os valores aleatórios em vez de XOR;
  *   intervalos [l, r] de multiconjunto -> prefixo de somas: pref[r] - pref[l-1].
- * Origem: PDF Aula 9 (Strings), seção 1.2.
  */
 #include <bits/stdc++.h>
 using namespace std;

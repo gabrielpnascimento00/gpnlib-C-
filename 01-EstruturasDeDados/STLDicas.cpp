@@ -1,13 +1,13 @@
 /*
  * STLDicas: usos da STL que apareceram nas questões
- * 1) set + lower_bound/upper_bound + erase de um intervalo inteiro (Homework_1/F.cpp, lasers):
+ * 1) set + lower_bound/upper_bound + erase de um intervalo inteiro (lasers):
  *    apaga todos os valores em [x1, x2] em O(k log n), onde k = quantos saem.
- * 2) Contar quantos valores de um vetor ORDENADO são <= x ou < x (Homework_2/E.cpp):
+ * 2) Contar quantos valores de um vetor ORDENADO são <= x ou < x:
  *    upper_bound(...) - begin() = qtde <= x ; lower_bound(...) - begin() = qtde < x.
- * 3) sort com comparador próprio (Homework_1/N.cpp): menor concatenação lexicográfica
+ * 3) sort com comparador próprio: menor concatenação lexicográfica
  *    ordena por a + b < b + a.
  * 4) priority_queue de mínimo: priority_queue<T, vector<T>, greater<T>>.
- * 5) map de frequência / two sum com map (Homework_2/L.cpp).
+ * 5) map de frequência / two sum com map.
  * 6) next_permutation (ver 03-ForcaBruta/Permutacoes.cpp).
  * Complexidades: set/map/multiset O(log n) por operação; sort O(n log n).
  */

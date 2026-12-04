@@ -7,7 +7,6 @@
  * Complexidade: O(n²).
  * Cuidados: % MOD; se a casa inicial for armadilha a resposta é 0 (a iterativa abaixo trata);
  *   na recursiva, memo = -1 significa "não calculado".
- * Origem: Homework_5/D (iterativo).cpp e Homework_5/D (recursivo).cpp.
  */
 #include <bits/stdc++.h>
 using namespace std;

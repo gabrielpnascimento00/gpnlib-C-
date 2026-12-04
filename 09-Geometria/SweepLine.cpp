@@ -11,7 +11,6 @@
  *   os códigos (abre = 0, fecha = 1).
  * Mesmo resultado do vetor de diferenças (01-EstruturasDeDados/DifferenceArray.cpp), mas a versão com
  *   eventos generaliza melhor (dá para misturar tipos de eventos na mesma ordenação).
- * Origem: PDF Aula 10 (Geometria), seção 1.
  */
 #include <bits/stdc++.h>
 using namespace std;

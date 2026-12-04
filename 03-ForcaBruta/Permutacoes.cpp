@@ -9,7 +9,6 @@
  * Cuidados: ORDENE antes (senão começa do meio e perde permutações).
  *   Para TSP pequeno, fixe o primeiro elemento e permute o resto ((n-1)! rotas).
  *   Com n > 10 pense em DP com bitmask (06-Bitmask/TSPBitmask.cpp).
- * Origem: Homework_2/N.cpp (Creating Strings).
  */
 #include <bits/stdc++.h>
 using namespace std;

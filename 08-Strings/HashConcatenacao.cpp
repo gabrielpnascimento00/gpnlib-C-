@@ -8,7 +8,6 @@
  *   operação é associativa, então dá para usar a mesma ideia da exponenciação rápida (dobrar).
  * Complexidade: O(|A| + log k).
  * Cuidados: compare os TAMANHOS antes (|A| * k pode passar de 10^18: use __int128).
- * Origem: PDF Aula 9 (Strings), seção 4.1.
  */
 #include <bits/stdc++.h>
 using namespace std;

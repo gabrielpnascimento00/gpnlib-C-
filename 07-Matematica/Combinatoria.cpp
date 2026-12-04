@@ -2,7 +2,7 @@
  * Combinatoria (binomial modular com fatoriais pré-calculados)
  * O que resolve: C(n, k) mod p para muitas consultas (Binomial Coefficients); contagens como
  *   "distribuir m maçãs iguais entre n crianças" = C(n + m - 1, m) (estrelas e barras,
- *   Distributing Apples, Homework_7/K.cpp); caminhos em grade sem obstáculos = C(a + b, a).
+ *   Distributing Apples); caminhos em grade sem obstáculos = C(a + b, a).
  * Ideia: C(n, k) = n! / (k! (n-k)!). Pré-calcula fact[i] e invFact[i]; invFact[MAX] com um único
  *   fexp e os outros de trás para frente: invFact[i-1] = invFact[i] * i.
  * Complexidade: O(MAXN) pré-cálculo (+ um O(log MOD)), O(1) por consulta.
@@ -10,7 +10,6 @@
  *   Só funciona com MOD primo e n < MOD. Chame precompute() antes de tudo.
  *   Fórmulas úteis: permutações com repetição n! / (c1! c2! ...);
  *   C(n, k) = C(n-1, k-1) + C(n-1, k) (triângulo de Pascal, sem módulo primo, n <= ~5000).
- * Origem: Homework_7/1_Uteis.cpp (segunda parte, só comentada) e Homework_7/K.cpp.
  */
 #include <bits/stdc++.h>
 using namespace std;

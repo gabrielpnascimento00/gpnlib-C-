@@ -4,13 +4,12 @@
  *   maior MDC entre dois elementos de um vetor com valores até 10^6 (Common Divisors).
  * Ideia: Euclides: gcd(a, b) = gcd(b, a % b), parando em gcd(a, 0) = a. O(log min(a, b)).
  *   lcm(a, b) = a / gcd(a, b) * b (divide ANTES de multiplicar para não estourar).
- *   Maior MDC de um par (Homework_7/L.cpp): conta quantas vezes cada valor aparece; para d do
+ *   Maior MDC de um par: conta quantas vezes cada valor aparece; para d do
  *   maior valor para baixo, conta quantos elementos são múltiplos de d; o primeiro d com
  *   pelo menos 2 múltiplos é a resposta. O(MAX log MAX) (série harmônica).
  * Cuidados: em C++17 já existem gcd e lcm (<numeric>), passe os dois do mesmo tipo (gcd(a, 0LL)...).
  *   __gcd(a, b) também funciona. Para listas, comece com g = 0 e l = 1 (elementos neutros).
- * Onde apareceu: Homework_7/L.cpp (Common Divisors), Homework_7/G.cpp (mesma contagem de
- *   múltiplos comparando com o MDC geral), Contest_1/G.py (MDC de dois números).
+ * Variação: mesma contagem de múltiplos comparando com o MDC geral do vetor.
  */
 #include <bits/stdc++.h>
 using namespace std;

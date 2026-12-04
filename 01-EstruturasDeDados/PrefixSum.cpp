@@ -10,12 +10,11 @@
  * Variações: XOR de intervalo (troque + e - por ^); prefix sum 2D:
  *   P[i][j] = a[i][j] + P[i-1][j] + P[i][j-1] - P[i-1][j-1]
  *   soma(x1,y1,x2,y2) = P[x2][y2] - P[x1-1][y2] - P[x2][y1-1] + P[x1-1][y1-1]
- * Onde mais apareceu:
- *   - Contest_4/A.cpp: quantas vezes "AC" aparece em s[l..r]. Com s 1-indexada (s = " " + s):
+ * Variações e usos:
+ *   - quantas vezes "AC" aparece em s[l..r]. Com s 1-indexada (s = " " + s):
  *     cnt[i] = cnt[i-1] + (s[i-1]=='A' && s[i]=='C'); resposta cnt[r] - cnt[l]
  *     (O(1) por consulta, em vez de percorrer a lista de posições).
- *   - Contest_2/K.cpp: em qual bloco cai a posição x? prefixo dos tamanhos + upper_bound.
- * Origem: Homework_1/I.cpp (Static Range Sum) e Homework_1/M.cpp (Subarray Sums II).
+ *   - em qual bloco cai a posição x? prefixo dos tamanhos + upper_bound.
  */
 #include <bits/stdc++.h>
 using namespace std;

@@ -8,7 +8,6 @@
  * Complexidade: O(n log k).
  * Cuidados: em multiset, erase(valor) apaga TODAS as cópias; use erase(find(valor)) para apagar uma.
  *   Para k par, esta versão devolve a menor das duas medianas.
- * Origem: Homework_1/H.cpp.
  */
 #include <bits/stdc++.h>
 using namespace std;

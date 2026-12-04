@@ -14,7 +14,6 @@
  * Complexidade: O(n) por ponto (n * q <= ~10^8) ou O(log n) por ponto após O(n).
  * Cuidados: SÓ vale para polígono convexo (côncavo: PontoEmPoligono.cpp). Funções dentro_n e dentro
  *   esperam vértices em sentido ANTI-HORÁRIO e n >= 3, sem três vértices colineares seguidos.
- * Origem: PDF Aula 10 (Geometria), seção 4.
  */
 #include <bits/stdc++.h>
 using namespace std;

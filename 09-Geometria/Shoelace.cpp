@@ -11,7 +11,6 @@
  * Cuidados: a função devolve o DOBRO da área (inteiro): só divida por 2 no fim (área termina em .5
  *   se for ímpar). Não esqueça o % n que fecha o polígono. Com coordenadas 10^9 e n grande use
  *   __int128 no acumulador. A consulta parcial só tem sentido geométrico em polígono convexo.
- * Origem: PDF Aula 10 (Geometria), seção 3.
  */
 #include <bits/stdc++.h>
 using namespace std;

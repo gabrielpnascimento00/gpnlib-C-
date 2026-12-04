@@ -9,14 +9,13 @@
  * Complexidade: O(n + m).
  * Variações:
  *   - Menor ordem lexicográfica: troque queue por priority_queue<int, vector<int>, greater<int>>.
- *   - Ordem ÚNICA? (Homework_3/I.cpp): em todo passo a fila precisa ter exatamente 1 vértice;
+ *   - Ordem ÚNICA?: em todo passo a fila precisa ter exatamente 1 vértice;
  *     se tiver 2 ou mais, existem duas ordens válidas.
- *   - Dicionário alienígena (Homework_3/P.cpp): para palavras consecutivas, a primeira letra
+ *   - Dicionário alienígena: para palavras consecutivas, a primeira letra
  *     diferente dá a aresta p1[i] -> p2[i]; se p2 é prefixo de p1 e é menor, é impossível.
  *     Rode Kahn nas 26 letras; se a ordem tiver menos de 26, há ciclo (Impossible).
- *   - DP em DAG (Homework_5/J.cpp): processando na ordem topológica, ways[filho] += ways[pai]
+ *   - DP em DAG: processando na ordem topológica, ways[filho] += ways[pai]
  *     (contar caminhos), ou best[filho] = max(best[filho], best[pai] + 1) (maior caminho).
- * Origem: Homework_3/I.cpp, Homework_3/P.cpp, Homework_5/J.cpp.
  */
 #include <bits/stdc++.h>
 using namespace std;

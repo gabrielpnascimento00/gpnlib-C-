@@ -8,11 +8,10 @@
  * Complexidade: O(n + m).
  * Cuidados: dist = -1 serve de "não visitado"; marque ao COLOCAR na fila (não ao tirar).
  *   Com pesos diferentes use Dijkstra. O caminho reconstruído sai invertido (reverse).
- * Onde apareceu (variações, todas abaixo do main original):
- *   - Homework_3/B(BFS).cpp: grafo implícito (número -> 2*número ou número-1).
- *   - Homework_3/F.cpp e J.cpp: distâncias numa árvore (ver DiametroArvore.cpp); J usa multi-origem.
- *   - Homework_4/P.cpp: alcançabilidade a partir de 1 e, no grafo reverso, até n.
- * Origem: Homework_3/Estudos/BFS.cpp (código original, só comentado) = CSES Message Route.
+ * Variações e usos:
+ *   - grafo implícito (número -> 2*número ou número-1).
+ *   - distâncias numa árvore (ver DiametroArvore.cpp); às vezes multi-origem.
+ *   - alcançabilidade a partir de 1 e, no grafo reverso, até n.
  */
 #include <bits/stdc++.h>
 using namespace std;
@@ -20,7 +19,7 @@ using namespace std;
 #define all(n) n.begin(), n.end()
 
 // ---------- Variação 1: BFS com várias origens (todas começam com distância 0) ----------
-// dist[v] = distância até a origem MAIS PRÓXIMA (Homework_3/J.cpp)
+// dist[v] = distância até a origem MAIS PRÓXIMA
 vector<int> bfsMultiOrigem(const vector<int>& origens, int n, const vector<vector<int>>& adj){
     vector<int> dist(n + 1, -1);
     queue<int> fila;
@@ -54,7 +53,7 @@ vector<vector<int>> bfsGrid(const vector<string>& g, int sx, int sy){
     return d;
 }
 
-// ---------- Variação 3: grafo implícito (Homework_3/B(BFS).cpp) ----------
+// ---------- Variação 3: grafo implícito ----------
 // Os vértices são estados (aqui, números até MAXN) e as arestas são as operações permitidas:
 //   if (top*2 <= MAXN && dist[top*2] == -1) { dist[top*2] = dist[top] + 1; fila.push(top*2); }
 //   if (top-1 >= 1   && dist[top-1] == -1) { dist[top-1] = dist[top] + 1; fila.push(top-1); }

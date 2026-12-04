@@ -10,12 +10,11 @@
  *   - caminho sem voltar: resposta = min(dp[cheia][last]) sem somar g[last][0];
  *   - começo livre: dp[1 << i][i] = custo inicial de i, para todo i;
  *   - contar: min vira soma (mod), base dp[1][0] = 1 (função hamiltonianos abaixo);
- *   - maximizar com exatamente m itens (Homework_6/K.cpp): dp[1<<i][i] = a[i],
+ *   - maximizar com exatamente m itens: dp[1<<i][i] = a[i],
  *     transição dp[mask | 1<<p][p] = max(..., dp[mask][a] + a[p] + regra[a][p]),
  *     resposta = max sobre masks com popcount == m.
  *   - reconstruir a rota: guarde pai[mask][last].
  * Cuidados: pule estados inalcançáveis (INF ou 0); com n <= 10, next_permutation basta.
- * Origem: Homework_6/E.cpp (Hamiltonian Flights), Homework_6/K.cpp, relatório Contest_7 (seção 6).
  */
 #include <bits/stdc++.h>
 using namespace std;

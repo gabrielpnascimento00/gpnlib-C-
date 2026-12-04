@@ -10,7 +10,6 @@
  * Complexidade: O(n) (cada índice entra e sai da pilha uma vez).
  * Cuidados: o sentinela (valor 0 no fim, ou -INF se houver negativos) esvazia a pilha.
  *   Use >= de um lado e > do outro para não contar duas vezes valores repetidos.
- * Origem: Homework_1/L.cpp (soma dos mínimos de todos os subarrays).
  */
 #include <bits/stdc++.h>
 using namespace std;

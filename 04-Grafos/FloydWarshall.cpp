@@ -8,12 +8,9 @@
  * Cuidados: dist[i][i] = 0; com arestas repetidas fique com a menor (min); não direcionado =
  *   preencher os dois sentidos. Com INF = 1e18, INF + INF = 2e18 ainda cabe em long long, mas
  *   com pesos negativos teste "if (dist[b][a] < INF && dist[a][c] < INF)" antes de somar.
- *   CORRIGIDO em relação ao Estudos/floyd_warshall.cpp: o "#define for(i, x)" quebrava qualquer
- *   outro for do arquivo, e o main lia n e m sem inicializar.
- * Onde apareceu:
- *   - Homework_4/G.cpp (Shortest Routes II): este main (-1 quando não existe caminho).
- *   - Homework_4/A.cpp: contar vértices i com dist[i][saida] <= tempo (grafo direcionado).
- * Origem: Homework_4/Estudos/floyd_warshall.cpp.
+ * Variações e usos:
+ *   - Shortest Routes II: este main (-1 quando não existe caminho).
+ *   - contar vértices i com dist[i][saida] <= tempo (grafo direcionado).
  */
 #include <bits/stdc++.h>
 using namespace std;

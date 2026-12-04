@@ -9,12 +9,12 @@
  * Cuidados: lo/hi em long long; mid = lo + (hi - lo) / 2; dentro de ok pare a soma cedo
  *   (break quando já bateu a meta) para não estourar long long; hi tem que ser uma resposta
  *   que com certeza funciona.
- * Onde apareceu:
- *   - Homework_2/A.cpp (Factory Machines): menor tempo, ok(t) = soma(t / k_i) >= produtos.
- *   - Homework_2/I.cpp (Aggressive Cows): maior distância, ok(d) = cabe colocar c vacas
+ * Variações e usos:
+ *   - Factory Machines: menor tempo, ok(t) = soma(t / k_i) >= produtos.
+ *   - Aggressive Cows: maior distância, ok(d) = cabe colocar c vacas
  *     andando gulosamente pelos estábulos ordenados.
- *   - Contest_3/C.cpp: achar o primeiro/último n com n(n+1)/2 >= valor (busca sobre fórmula).
- *   - Contest_5/D.cpp: menor número cujo "mid - mid/x" atinge y.
+ *   - achar o primeiro/último n com n(n+1)/2 >= valor (busca sobre fórmula).
+ *   - menor número cujo "mid - mid/x" atinge y.
  * Ver também: lower_bound/upper_bound em 01-EstruturasDeDados/STLDicas.cpp.
  */
 #include <bits/stdc++.h>

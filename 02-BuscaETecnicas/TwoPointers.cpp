@@ -8,13 +8,13 @@
  * Complexidade: O(n) (mais O(n log n) se precisar ordenar). 3SUM: O(n²).
  * Cuidados: a condição precisa ser monótona (só funciona com números não negativos no caso da soma).
  *   Em 3SUM guarde o índice original antes de ordenar (pair<valor, índice>).
- * Onde apareceu:
- *   - Homework_2/K.cpp: maior subarray com soma <= t (janela variável).
- *   - Homework_2/C.cpp: maior grupo com max - min <= 5 (ordena + janela).
- *   - Contest_3/H.cpp (Sum of Three Values): fixa i e usa dois ponteiros no resto.
- *   - Contest_5/K.cpp: ponteiros nas duas pontas da string (p1++, p2--).
- *   - Contest_1/C.cpp, Contest_7/H.cpp: intercalar sequências (merge) com um ponteiro em cada.
- *   - Two sum sem ordenar: map (01-EstruturasDeDados/STLDicas.cpp, Homework_2/L.cpp).
+ * Variações e usos:
+ *   - maior subarray com soma <= t (janela variável).
+ *   - maior grupo com max - min <= 5 (ordena + janela).
+ *   - Sum of Three Values: fixa i e usa dois ponteiros no resto.
+ *   - ponteiros nas duas pontas da string (p1++, p2--).
+ *   - intercalar sequências (merge) com um ponteiro em cada.
+ *   - Two sum sem ordenar: map (01-EstruturasDeDados/STLDicas.cpp).
  */
 #include <bits/stdc++.h>
 using namespace std;

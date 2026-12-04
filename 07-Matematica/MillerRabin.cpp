@@ -1,7 +1,7 @@
 /*
  * MillerRabin (teste de primalidade para números até ~10^18)
  * O que resolve: "n é primo?" para n grande (o O(√n) não roda com n = 10^18);
- *   próximo primo depois de n (Next Prime, Homework_7/Q.cpp e este main).
+ *   próximo primo depois de n (Next Prime e este main).
  * Ideia: escreve n - 1 = d * 2^s (d ímpar). Para cada base a, calcula x = a^d mod n e eleva ao
  *   quadrado até s - 1 vezes. Se n é primo, a sequência tem que conter 1 logo de cara ou n - 1 em
  *   algum ponto; se não tiver, n é composto com certeza. Com as 12 bases primas até 37 o teste é
@@ -10,7 +10,6 @@
  * Cuidados: a * b mod n com n ~ 10^18 estoura long long: o __int128 no mulmod resolve.
  *   Para n <= 10^12 um teste por divisão até √n também serve (FatoracaoEDivisores.cpp);
  *   para muitos n <= 10^7 use o Crivo.
- * Origem: Homework_7/1_Miller-Rabin.cpp (código original, só comentado).
  */
 #include <bits/stdc++.h>
 using namespace std;

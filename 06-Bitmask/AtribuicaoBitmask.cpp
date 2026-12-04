@@ -9,7 +9,6 @@
  * Complexidade: O(n * 2^n).
  * Cuidados: % MOD na contagem. Se N > 21, não é bitmask: Húngaro ou fluxo.
  *   Lados de tamanhos diferentes: faça a máscara sobre o lado MENOR.
- * Origem: Homework_6/M.cpp (Matching, AtCoder DP O) e relatório Contest_7 (seção 5).
  */
 #include <bits/stdc++.h>
 using namespace std;

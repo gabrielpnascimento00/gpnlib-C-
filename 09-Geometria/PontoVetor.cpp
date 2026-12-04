@@ -14,7 +14,6 @@
  *   e é a peça de envoltória convexa, ponto em polígono e interseção de segmentos.
  * Cuidados: coordenadas inteiras -> long long (|coord| <= 10^9 -> cross até 2*10^18, ainda cabe).
  *   Evite double no cross. Faça só as operações que o problema precisa (struct mínima).
- * Origem: PDF Aula 10 (Geometria), seção 0.
  */
 #include <bits/stdc++.h>
 using namespace std;

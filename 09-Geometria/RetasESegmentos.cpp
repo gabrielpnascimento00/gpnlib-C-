@@ -14,7 +14,6 @@
  * Complexidade: O(1).
  * Cuidados: tudo em long long até a divisão final. Para só comparar distâncias, compare
  *   cross² / |b-a|² (ou multiplique cruzado), sem sqrt. Segmento degenerado (a == b): trate à parte.
- * Origem: PDF Aula 10 (Geometria), seção 6.
  */
 #include <bits/stdc++.h>
 using namespace std;

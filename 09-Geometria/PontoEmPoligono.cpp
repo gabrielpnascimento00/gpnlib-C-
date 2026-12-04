@@ -15,7 +15,6 @@
  * Complexidade: O(n) por ponto (n * m <= ~10^8).
  * Cuidados: os truques do convexo (soma de áreas, busca binária no leque) ERRAM em polígono côncavo.
  *   Não use a.y >= q.y na regra (conta vértice errado).
- * Origem: PDF Aula 10 (Geometria), seção 8.
  */
 #include <bits/stdc++.h>
 using namespace std;

@@ -9,7 +9,6 @@
  * Complexidade: O(n * m) tempo e memória.
  * Cuidados: a memo precisa caber (1000 x 1000 ll = 8 MB ok; 10^4 x 10^4 não cabe).
  *   Versão iterativa: dp[i][j] = (a[i-1]==b[j-1]) ? dp[i-1][j-1]+1 : max(dp[i-1][j], dp[i][j-1]).
- * Origem: Homework_5/I.cpp (Longest Common Subsequence, CSES).
  */
 #include <bits/stdc++.h>
 using namespace std;

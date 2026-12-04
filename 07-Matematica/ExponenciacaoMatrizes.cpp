@@ -14,11 +14,10 @@
  *   ... + x²                             [F(x), F(x-1), (x+1)², x+1, 1]  [2,3,1,0,0]/[1,0,0,0,0]/[0,0,1,2,1]/[0,0,0,1,1]/[0,0,0,0,1]
  *   ... + 2^x                            [F(x), F(x-1), 2^(x+1)]         [2,3,1]/[1,0,0]/[0,0,2]
  *   Fibonacci: M = [1,1]/[1,0], M^n = [[F(n+1), F(n)], [F(n), F(n-1)]].
- *   Dado (Homework_7/D.cpp): f(n) = f(n-1) + ... + f(n-6): 1ª linha toda 1, subdiagonal 1; f(n) = (M^n)[0][0].
+ *   Dado: f(n) = f(n-1) + ... + f(n-6): 1ª linha toda 1, subdiagonal 1; f(n) = (M^n)[0][0].
  * Cuidados: zere a matriz resultado antes de acumular; % MOD em cada soma; produto não comuta.
- *   Homework_7/B.cpp: se precisa saber se EXISTE caminho (a contagem mod p pode dar 0 mesmo existindo),
+ *   Se precisa saber se EXISTE caminho (a contagem mod p pode dar 0 mesmo existindo),
  *   carregue junto uma matriz booleana (OR de ANDs) e exponencie as duas.
- * Origem: Homework_7/D.cpp, H.cpp, B.cpp e Aula 7 (seção 8).
  */
 #include <bits/stdc++.h>
 using namespace std;
@@ -52,7 +51,7 @@ Matriz matPow(Matriz base, ll p){                           // O(T³ log p)
     return ans;
 }
 
-// Throwing Dice (Homework_7/D.cpp): maneiras de somar n com dados de 1 a 6
+// Throwing Dice: maneiras de somar n com dados de 1 a 6
 ll dado(ll n){
     Matriz M(6, vector<ll>(6, 0));
     for (int j = 0; j < 6; j++) M[0][j] = 1;                // f(x+1) = f(x) + ... + f(x-5)

@@ -7,10 +7,9 @@
  * Complexidade: O(m log m).
  * Cuidados: se no fim escolhidas.size() != n - 1, o grafo é desconexo (IMPOSSIBLE).
  *   Custo total em long long.
- * Variação (Homework_4/D.cpp): a aresta (a, b, w) está em ALGUMA MST <=> a e b NÃO estão conectados
+ * Variação: a aresta (a, b, w) está em ALGUMA MST <=> a e b NÃO estão conectados
  *   usando só arestas de peso < w. Processe as arestas por peso; para o grupo de peso w, teste
  *   todas antes de juntar qualquer uma do grupo. (Rodar Kruskal inteiro por consulta é lento.)
- * Origem: Homework_4/Estudos/kruskall.cpp (código original, só comentado) e Homework_4/J.cpp.
  */
 #include <bits/stdc++.h>
 using namespace std;
@@ -43,7 +42,7 @@ struct DSU{
         }
         pai[b] = a;
         tamanho[a] += tamanho[b];
-        return true; 
+        return true;
     }
 };
 

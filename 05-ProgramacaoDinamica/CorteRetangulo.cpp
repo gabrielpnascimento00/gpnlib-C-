@@ -7,7 +7,6 @@
  *   Os subproblemas são sempre menores, então a ordem crescente de x e y funciona.
  * Complexidade: O(a * b * (a + b)) (500 x 500 x 1000 = 2,5 * 10^8, passa em C++).
  * Mesma estrutura de DP de intervalos: dp[l][r] = min sobre k de dp[l][k] + dp[k+1][r] + custo.
- * Origem: Homework_5/L.cpp.
  */
 #include <bits/stdc++.h>
 using namespace std;

@@ -4,7 +4,7 @@
  * Ideia: num palíndromo, toda letra aparece um número PAR de vezes, exceto no máximo uma
  *   (a do meio, quando o tamanho é ímpar). Monta: metade de cada letra + a letra ímpar + espelho.
  * Complexidade: O(n + alfabeto).
- * Onde apareceu: Contest_4/G.cpp (só verificar: yes/no) e Contest_7/D.cpp (construir).
+ * Variações: só verificar (yes/no) ou construir o palíndromo.
  * Ver também: palíndromos em substrings com hash (StringHashing.cpp).
  */
 #include <bits/stdc++.h>

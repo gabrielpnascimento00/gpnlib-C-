@@ -10,12 +10,10 @@
  *   depois O(1) por consulta.
  * Cuidados: vetores grandes GLOBAIS; 1LL * i * i para N >= ~5*10^4 ao quadrado; o crivo só serve
  *   se dá para alocar N (para n = 10^12 isolado, use divisão até √n ou Miller-Rabin).
- *   A versão do repositório (Homework_7/Q.cpp, Contest_8/B.cpp) começava o j em i, o que também
- *   funciona (o primo é guardado antes de ser riscado), só faz trabalho a mais.
- * Onde apareceu:
- *   - Homework_7/O.cpp (Counting Divisors): crivo especial (este main).
- *   - Homework_7/Q.cpp: lista de primos para testar candidatos por divisão até √n.
- *   - Contest_8/B.cpp: imprimir produtos de primos consecutivos primos[i] * primos[i+1].
+ * Variações e usos:
+ *   - Counting Divisors: crivo especial (este main).
+ *   - lista de primos para testar candidatos por divisão até √n.
+ *   - imprimir produtos de primos consecutivos primos[i] * primos[i+1].
  */
 #include <bits/stdc++.h>
 using namespace std;

@@ -7,10 +7,9 @@
  * Complexidade: O(n).
  * Cuidados: long long; com todos negativos a resposta é o maior elemento (não 0), por isso
  *   ans começa em a[0].
- * Variação (Contest_6/E.cpp): de trás para frente, soma[i] = a[i] + max(0, soma[i+1]) é o melhor
+ * Variação: de trás para frente, soma[i] = a[i] + max(0, soma[i+1]) é o melhor
  *   subarray que COMEÇA em i; ans[i] = max(soma[i], ans[i+1]) é o melhor dentro do sufixo i.
  *   Responde cada consulta "a partir de q" em O(1).
- * Origem: Contest_6/E.cpp.
  */
 #include <bits/stdc++.h>
 using namespace std;

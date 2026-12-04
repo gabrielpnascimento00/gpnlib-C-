@@ -6,14 +6,12 @@
  *   "if (peso_total > dist[vert]) continue;" pula entradas velhas da fila (lazy deletion).
  * Complexidade: O((n + m) log m).
  * Cuidados: pesos negativos -> Bellman-Ford. dist em long long com INF = 1e18.
- *   CORRIGIDO em relação ao Estudos/dijkstra.cpp: faltava dist[inicio] = 0 e dist era vector<int>.
  * Variações:
- *   - Dijkstra com estados (Homework_4/E.cpp, Flight Discount): o vértice vira (v, cupons usados);
+ *   - Dijkstra com estados (Flight Discount): o vértice vira (v, cupons usados);
  *     dist[v][c]. De cada aresta sai a transição normal e, se c < max, a com custo/2 e c + 1.
- *   - Produto de pesos >= 1 (Contest_5/E.cpp): minimizar produto = minimizar soma de log(peso)
+ *   - Produto de pesos >= 1: minimizar produto = minimizar soma de log(peso)
  *     (use long double).
  *   - Caminho: guarde pai[vizinho] = vert ao relaxar e volte do destino (como na BFS).
- * Origem: Homework_4/Estudos/dijkstra.cpp (código original comentado e corrigido).
  */
 #include <bits/stdc++.h>
 using namespace std;
@@ -47,7 +45,7 @@ void dijkstra(int inicio, vector<vector<pair<ll, int>>>& adj, vector<ll>& dist){
     }
 }
 
-// Variação: Flight Discount (Homework_4/E.cpp). adj2[v] = (vizinho, custo). qte_max cupons.
+// Variação: Flight Discount. adj2[v] = (vizinho, custo). qte_max cupons.
 ll dijkstraCupom(int n, vector<vector<pair<int, ll>>>& adj2, int qte_max){
     vector<vector<ll>> dist(n + 1, vector<ll>(qte_max + 1, INF)); // dist[vértice][cupons usados]
     priority_queue<tuple<ll,int,int>, vector<tuple<ll,int,int>>, greater<>> fila;

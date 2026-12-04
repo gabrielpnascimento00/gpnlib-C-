@@ -9,7 +9,6 @@
  * Complexidade: O(n * B), B = número de bits (30 para valores até 10^9). Memória ~ n * B nós.
  * Cuidados: insira ps[0] = 0 antes (subarrays que começam no índice 0);
  *   consulte ANTES de inserir o prefixo atual. Para valores até 10^18 use B = 60 e long long.
- * Origem: PDF Aula 9 (Strings), seção 3.
  */
 #include <bits/stdc++.h>
 using namespace std;

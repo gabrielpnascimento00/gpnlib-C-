@@ -7,12 +7,10 @@
  *   Para cada item (custo, m): dp[j | m] = min(dp[j | m], dp[j] + custo) para todo j.
  *   O OR é idempotente, então atualizar no próprio vetor não usa o item duas vezes com ganho.
  * Complexidade: O(2^B * N).
- * Truque do "menor descoberto" (cobrir N objetos, report Contest_7, problema Gabmei):
+ * Truque do "menor descoberto" (cobrir N objetos):
  *   a ordem das ações não importa, então toda transição cobre o menor objeto ainda descoberto
  *   i = __builtin_ctz(~mask). Cai de O(2^n * n²) para O(2^n * n). (função coberturaMinima abaixo)
  * Cuidados: INF + custo estoura int: long long e "if (dp[j] == INF) continue".
- * Origem: Homework_6/A (Sem bitmask).cpp (testava as 7 combinações à mão; aqui a versão com bitmask)
- *   e Contest_7/relatorio-dp-bitmasks.md (seções 4 e 7).
  */
 #include <bits/stdc++.h>
 using namespace std;

@@ -8,8 +8,8 @@
  *   no final é um primo (o único fator maior que √n).
  * Complexidade: O(√n) (10^12 -> 10^6 passos).
  * Cuidados: i * i <= n com long long. Para MUITOS números até 10^6/10^7, use o Crivo (spf).
- * Onde apareceu: Homework_7/R.cpp (conta fatores primos até um limite; se sobrar fator maior
- *   que o limite, a resposta é especial), Aula 7 (seções 2 e 3).
+ * Variação: contar fatores primos até um limite; se sobrar fator maior que o limite,
+ *   a resposta é especial.
  */
 #include <bits/stdc++.h>
 using namespace std;

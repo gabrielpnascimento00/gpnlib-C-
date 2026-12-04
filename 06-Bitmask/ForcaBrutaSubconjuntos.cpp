@@ -8,22 +8,22 @@
  *   soma[mask] = soma[mask & (mask - 1)] + a[__builtin_ctz(mask)].
  * Extras (no fim do arquivo):
  *   - Submáscaras: for (sub = mask; sub > 0; sub = (sub - 1) & mask). Somando sobre todas as
- *     máscaras custa O(3^n). Ex.: particionar em grupos (Grouping, Homework_6/L.cpp: a versão do
- *     repositório estava incompleta; a função grouping abaixo é a solução completa).
+ *     máscaras custa O(3^n). Ex.: particionar em grupos
+ *     (função grouping abaixo).
  *   - Meet in the middle (N até ~40): enumera 2^(n/2) somas de cada metade, ordena uma e combina
  *     com busca binária / dois ponteiros.
  *   - Máscara na base 3 (cada item com 3 estados): dígito i = (m / p3[i]) % 3, até n ~ 13.
- * Onde apareceu:
- *   - Homework_2/M.cpp (Apple Division): este main.
- *   - Homework_2/O.cpp: contar subconjuntos com soma em [l, r] e (maior - menor) >= x.
- *   - Contest_3/H.cpp (variação): filtrar __builtin_popcount(mask) == 3.
+ * Variações e usos:
+ *   - Apple Division: este main.
+ *   - contar subconjuntos com soma em [l, r] e (maior - menor) >= x.
+ *   - variação: filtrar __builtin_popcount(mask) == 3.
  */
 #include <bits/stdc++.h>
 using namespace std;
 #define endl '\n'
 #define ll long long
 
-// Homework_2/O.cpp: quantos subconjuntos com soma em [l, r] e max - min >= x
+// quantos subconjuntos com soma em [l, r] e max - min >= x
 int contaSubconjuntos(const vector<ll>& arr, ll l, ll r, ll x){
     int n = arr.size(), ans = 0;
     for (int mask = 1; mask < (1 << n); mask++){
@@ -40,7 +40,7 @@ int contaSubconjuntos(const vector<ll>& arr, ll l, ll r, ll x){
     return ans;
 }
 
-// Grouping (Homework_6/L.cpp): particionar n <= 16 itens em grupos maximizando a soma de
+// Grouping: particionar n <= 16 itens em grupos maximizando a soma de
 // a[i][j] para todo par i < j no mesmo grupo. dp[mask] = melhor para os itens de mask.
 ll grouping(const vector<vector<ll>>& a){
     int n = a.size();

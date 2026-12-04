@@ -9,11 +9,10 @@
  *   V2: dp[v] = menor peso com valor exatamente v; resposta = maior v com dp[v] <= W.
  * Complexidade: V1 O(N * W); V2 O(N * soma dos valores).
  * Cuidados: para itens ilimitados (unbounded), percorra w CRESCENTE.
- *   A versão recursiva do Homework (dp[item][peso]) gasta N * W de memória (100 * 10^5 ll = 80 MB);
+ *   A versão recursiva (dp[item][peso]) gasta N * W de memória (100 * 10^5 ll = 80 MB);
  *   a iterativa 1D abaixo gasta só W.
- * Recursiva original (Homework_5/E.cpp):
+ * Recursiva:
  *   solve(item, cap) = max(solve(item+1, cap), valor[item] + solve(item+1, cap - peso[item]))
- * Origem: Homework_5/E.cpp (Knapsack 1) e Homework_5/G.cpp (Knapsack 2).
  */
 #include <bits/stdc++.h>
 using namespace std;

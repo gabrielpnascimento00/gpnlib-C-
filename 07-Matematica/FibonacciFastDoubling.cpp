@@ -9,7 +9,6 @@
  * Complexidade: O(log n).
  * Cuidados: (2F(k+1) - F(k)) pode ficar negativo: some MOD antes do %.
  *   Alternativa geral para qualquer recorrência linear: ExponenciacaoMatrizes.cpp.
- * Origem: Homework_7/E.cpp.
  */
 #include <bits/stdc++.h>
 using namespace std;
@@ -35,7 +34,7 @@ int main(){
     ll n; cin >> n;
     cout << fib(n).first << endl;
 
-    // Homework_7/E.cpp: f(1) = a, f(2) = b  =>  f(n) = F(n-2)*a + F(n-1)*b  (n >= 2)
+    // f(1) = a, f(2) = b  =>  f(n) = F(n-2)*a + F(n-1)*b  (n >= 2)
     //   auto [f1, f2] = fib(n - 2); ans = (f1 * a + f2 * b) % MOD;
 
     return 0;

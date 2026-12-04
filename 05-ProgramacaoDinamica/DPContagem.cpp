@@ -9,8 +9,7 @@
  *   - ordem IMPORTA (1+2 != 2+1): for s { for moeda }     (é o caso do dado)
  *   - ordem NÃO importa (só o multiconjunto): for moeda { for s = moeda..x }
  *   Com n até 10^18 a recorrência é linear: use exponenciação de matrizes
- *   (07-Matematica/ExponenciacaoMatrizes.cpp, Homework_7/D.cpp).
- * Origem: Homework_5/A.cpp.
+ *   (07-Matematica/ExponenciacaoMatrizes.cpp).
  */
 #include <bits/stdc++.h>
 using namespace std;

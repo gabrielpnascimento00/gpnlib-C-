@@ -8,7 +8,6 @@
  *   Para colocar a pessoa i: se cabe, soma na viagem atual; senão abre uma nova viagem só com ela.
  * Complexidade: O(2^n * n).
  * Cuidados: dp[0] = {1, 0} (uma viagem aberta e vazia); pair<int, ll> compara na ordem certa.
- * Origem: Homework_6/B.cpp.
  */
 #include <bits/stdc++.h>
 using namespace std;

@@ -6,7 +6,6 @@
  *   freq[x] guarda quantas vezes x aparece na janela; quando freq vira 0 um distinto sai,
  *   quando sai de 0 para 1 um distinto entra.
  * Complexidade: O(n log n) com map (O(n) com unordered_map ou vetor se os valores forem pequenos).
- * Origem: Homework_1/E.cpp (Distinct Values in Subarrays / janela de tamanho k).
  */
 #include <bits/stdc++.h>
 using namespace std;

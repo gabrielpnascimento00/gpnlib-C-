@@ -10,13 +10,12 @@
  *   (INF + peso negativo daria um valor falso). Para achar ciclo em QUALQUER lugar do grafo,
  *   comece com dist = 0 para todos (como uma origem virtual ligada a todos).
  * Variações:
- *   - Homework_4/M.cpp (Cycle Finding): achaCicloNegativo abaixo. Guarda pai[] e o último vértice
+ *   - Cycle Finding: achaCicloNegativo abaixo. Guarda pai[] e o último vértice
  *     relaxado x na n-ésima rodada; anda n vezes x = pai[x] (garante estar DENTRO do ciclo) e
  *     segue os pais até voltar em x.
- *   - Homework_4/P.cpp (High Score, maior caminho de 1 a n): pesos com sinal trocado; mantenha só
+ *   - High Score, maior caminho de 1 a n: pesos com sinal trocado; mantenha só
  *     arestas cujos dois vértices são alcançáveis a partir de 1 (BFS) E chegam em n (BFS no grafo
  *     reverso). Se ainda houver ciclo negativo -> -1; senão resposta = -dist[n].
- * Origem: Homework_4/Estudos/bellman_ford.cpp (código original, só comentado) e Homework_4/M.cpp.
  */
 #include <bits/stdc++.h>
 using namespace std;
@@ -35,7 +34,7 @@ bool bellman_ford(int origem, int tamanho, vector<ll>& dist){
         bool mudou = false;
 
         for (auto [a, b, peso] : arestas){
-            
+
             if (dist[a] == INF){continue;} //Nao chegou em 'a' ainda
 
             if (dist[a] + peso < dist[b]){ //Achou caminho melhor ate b
@@ -55,7 +54,7 @@ bool bellman_ford(int origem, int tamanho, vector<ll>& dist){
     return false; //Se nao tem como melhorar a distancia, quer dizer que nao tem o ciclo
 }
 
-// Homework_4/M.cpp: devolve os vértices de um ciclo negativo (fechando no primeiro) ou vazio
+// devolve os vértices de um ciclo negativo (fechando no primeiro) ou vazio
 vector<int> achaCicloNegativo(int n){
     vector<ll> dist(n + 1, 0);       // origem virtual: todos começam com 0
     vector<int> pai(n + 1, -1);

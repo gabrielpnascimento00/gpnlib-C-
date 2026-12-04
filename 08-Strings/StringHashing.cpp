@@ -13,12 +13,11 @@
  *   - Palíndromo: s[l..r] == reverso <=> A.get(l, r) == R.get(n-1-r, n-1-l), R = hash da reversa.
  *   - LCP de sufixos i e j: busca binária no tamanho (prefixo igual é monótono). O(log n).
  *   - Menor período p: s[0..n-p-1] == s[p..n-1] (prefixo == sufixo). Repetição exata: só p que divide n.
- *   - Rotação (Contest_8/A.cpp): t é rotação de s <=> |s| == |t| e t aparece em s + s
+ *   - Rotação: t é rotação de s <=> |s| == |t| e t aparece em s + s
  *     (hash de t comparado com as janelas de s + s, ou (s + s).find(t) != npos).
  * Cuidados: valores 'a' -> 1 ... 'z' -> 26 (NUNCA 0: "a", "aa" teriam o mesmo hash); somar M na
  *   subtração; long long nos produtos; não use overflow natural de unsigned (2^64): Thue-Morse quebra.
  *   Para caracteres quaisquer use v = (unsigned char)s[i] e P > 256 (ex.: 257 e 263).
- * Origem: PDF Aula 9 (Strings), seções 1.3 a 1.7, 4.2, 4.3 e 6.
  */
 #include <bits/stdc++.h>
 using namespace std;
